@@ -8,7 +8,7 @@ Modèle commun + Annexe A « Prêt au Jour J » + Annexe B « Renfort ADV indust
 Les éléments entre [crochets] sont à compléter ou à confirmer avant usage.
 Référence : LM-[AAAA]-[NN]   —   Devis associé n° : [_____]   —   Date : [__/__/____]
 1. Parties
-Le Prestataire : Hervé MENGUE EI, entrepreneur individuel (micro-entreprise), exerçant sous la marque « Readiness Industry », SIREN 104 588 215, établissement : [adresse], Beauvais (Oise) ; e-mail : [email pro] (à défaut hmreadinessindustry@gmail.com) ; téléphone : [téléphone].
+Le Prestataire : Hervé MENGUE EI, entrepreneur individuel (micro-entreprise), exerçant sous la marque « Readiness Industry », SIREN 104 588 215, établissement : [adresse], Beauvais (Oise) ; e-mail : [email pro] (à défaut herve.mengue@readiness-industry.fr) ; téléphone : [téléphone].
 Le Client : [raison sociale], [forme juridique], SIREN/SIRET [_____], siège : [adresse], représenté par [nom, fonction], dûment habilité.
 Interlocuteur désigné du Client (pouvoir de validation) : [nom, fonction, e-mail, téléphone]. Suppléant : [_____].
 2. Contexte

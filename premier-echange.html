@@ -18,7 +18,9 @@
 h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 10px}
 .lead{color:var(--muted);font-size:1.05rem;margin:0 0 18px}
 .cta{display:inline-block;background:#26756c;color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 18px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .small{color:var(--muted);font-size:.85rem;margin-top:18px}
+@media(max-width:600px){.actions{flex-direction:column;align-items:stretch}.actions .cta{text-align:center}}
 </style>
 <script src="analytics.js" defer></script>
 <script src="mobile-nav.js" defer></script>
@@ -28,7 +30,11 @@ h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 10px}
   <h1>Prêt au Jour J</h1>
   <p class="lead">Readiness Industry aide les chefs de projet industriels à éviter les retards de démarrage, en vérifiant tout ce qui doit être prêt avant le jour J d'une mise en service, d'une nouvelle ligne, d'une extension ou d'un déménagement d'usine. Le service s'appelle «&nbsp;Prêt au Jour J&nbsp;». Le chef de projet reste décisionnaire. Zone&nbsp;: Oise, Somme (Amiens), Île-de-France.</p>
   <p class="lead">Un court échange de 15 minutes, si vous le souhaitez.</p>
-  <a class="cta" href="mailto:hmreadinessindustry@gmail.com?subject=Mon%20projet">Décrivez-nous votre projet en deux lignes</a>
+  <p class="actions">
+    <a class="cta" href="mailto:herve.mengue@readiness-industry.fr?subject=Mon%20projet">Décrivez-nous votre projet en deux lignes</a>
+    <a class="cta" href="/choisir-un-creneau.html" target="_blank" rel="noopener noreferrer">Choisir un créneau</a>
+  </p>
+  <p class="small">Premier échange de 15 minutes, en visio ou dans vos locaux, si vous préférez.</p>
   <p class="small"><a href="pret-au-jour-j.html">Prêt au Jour J</a> · <a href="mentions-legales.html">Mentions légales</a></p>
 </div>
 </body>

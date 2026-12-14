@@ -4,7 +4,7 @@
   var API = "https://api.web3forms.com/submit";
   var ACCESS_KEY = "703aea08-dec2-44fc-ba45-a5bcb6f9a3b7";
   var FROM_NAME = "Site Readiness Industry";
-  var FALLBACK_EMAIL = "hmreadinessindustry@gmail.com";
+  var FALLBACK_EMAIL = "herve.mengue@readiness-industry.fr";
   var TIMEOUT_MS = 90000;
 
   window.riMailtoHref = function (subject, lines) {
@@ -37,7 +37,6 @@
    */
   var LEAD_BY_FORM = {
     "contact-form": { form_name: "contact_accueil", method: "contact_home" },
-    "adv-form": { form_name: "contact_adv", method: "contact_adv" },
     essai: { form_name: "point_48h", method: "point_48h_page" }
   };
 

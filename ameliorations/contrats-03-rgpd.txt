@@ -6,7 +6,7 @@ ACCORD DE SOUS-TRAITANCE DE DONNÉES PERSONNELLES
 Article 28 du RGPD — rédigé sur la base des clauses contractuelles types proposées par la CNIL
 ⚠ Modèle — relecture conseillée (ex. BGE Beauvais, CCI Oise ou juriste). Document type, ne constitue pas un conseil juridique.
 Les éléments entre [crochets] sont à compléter ou à confirmer avant usage.
-Entre le Client [raison sociale, SIREN, adresse, représentant], responsable de traitement (le « Responsable de traitement »), et le Prestataire Hervé MENGUE EI, entrepreneur individuel (micro-entreprise), exerçant sous la marque « Readiness Industry », SIREN 104 588 215, établissement : [adresse], Beauvais (Oise) ; e-mail : [email pro] (à défaut hmreadinessindustry@gmail.com) ; téléphone : [téléphone], sous-traitant (le « Sous-traitant »).
+Entre le Client [raison sociale, SIREN, adresse, représentant], responsable de traitement (le « Responsable de traitement »), et le Prestataire Hervé MENGUE EI, entrepreneur individuel (micro-entreprise), exerçant sous la marque « Readiness Industry », SIREN 104 588 215, établissement : [adresse], Beauvais (Oise) ; e-mail : [email pro] (à défaut herve.mengue@readiness-industry.fr) ; téléphone : [téléphone], sous-traitant (le « Sous-traitant »).
 Rattaché à : lettre de mission n° LM-[____] du [__/__/____] (la « Mission »).
 1. Objet
 Les présentes clauses définissent les conditions dans lesquelles le Sous-traitant traite, pour le compte du Responsable de traitement, les données à caractère personnel nécessaires à la Mission, conformément au Règlement (UE) 2016/679 du 27 avril 2016 (« RGPD ») et à la loi n° 78-17 du 6 janvier 1978 modifiée.
