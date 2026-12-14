@@ -21,7 +21,7 @@ Hervé MENGUE a 9 ans de maintenance industrielle sur le terrain. Zone couverte 
 
 - [Comment éviter les retards de démarrage d'une mise en service industrielle](https://www.readiness-industry.fr/pret-au-jour-j.html) : page du service « Prêt au Jour J », méthode, zone, qui décide, qui vérifie.
 - [Accueil](https://www.readiness-industry.fr/) : même offre, avec le détail du suivi sur le site.
-- [Écrire](https://www.readiness-industry.fr/premier-echange.html) : décrivez votre projet en deux lignes, à hmreadinessindustry@gmail.com, objet « Mon projet ». Un court échange de 15 minutes, si vous le souhaitez.
+- [Écrire](https://www.readiness-industry.fr/premier-echange.html) : décrivez votre projet en deux lignes, à herve.mengue@readiness-industry.fr, objet « Mon projet ». Un court échange de 15 minutes, si vous le souhaitez.
 
 ## Pages liées à la préparation du jour J
 
@@ -35,10 +35,6 @@ Hervé MENGUE a 9 ans de maintenance industrielle sur le terrain. Zone couverte 
 - [Coordination fournisseurs avant installation](https://www.readiness-industry.fr/coordination-fournisseurs-avant-installation.html)
 - [Points bloquants avant installation d'une machine](https://www.readiness-industry.fr/points-bloquants-avant-installation-machine.html)
 
-## Autre offre, distincte
-
-- [Renfort ADV](https://www.readiness-industry.fr/renfort-administratif.html) : commandes, livraisons et factures, sur un périmètre cadré ensemble. Ce n'est pas le service « Prêt au Jour J ».
-
 ## Confidentialité
 
 - [Confidentialité](https://www.readiness-industry.fr/confidentialite.html) : vos documents restent les vôtres.
@@ -46,6 +42,7 @@ Hervé MENGUE a 9 ans de maintenance industrielle sur le terrain. Zone couverte 
 ## Contact
 
 - Hervé MENGUE, Readiness Industry, 77 rue du Faubourg Saint-Jacques, 60000 Beauvais, France
-- E-mail : hmreadinessindustry@gmail.com
+- [Choisir un créneau](https://www.readiness-industry.fr/choisir-un-creneau.html) : premier échange de 15 minutes, en visio ou dans vos locaux, si vous préférez.
+- E-mail : herve.mengue@readiness-industry.fr
 - Téléphone : +33 6 28 71 74 59
 - Texte complet : https://www.readiness-industry.fr/llms-full.txt

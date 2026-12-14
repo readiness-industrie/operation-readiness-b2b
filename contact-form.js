@@ -46,7 +46,7 @@
       if (typeof window.riWeb3Submit !== "function") {
         if (err) {
           err.innerHTML =
-            'L\'envoi est indisponible. Écrivez à <a href="mailto:hmreadinessindustry@gmail.com">hmreadinessindustry@gmail.com</a>.';
+            'L\'envoi est indisponible. Écrivez à <a href="mailto:herve.mengue@readiness-industry.fr">herve.mengue@readiness-industry.fr</a>.';
           show(err, true);
         }
         return;
@@ -87,7 +87,7 @@
           show(wait, false);
           if (err) {
             err.innerHTML =
-              'L\'envoi n\'a pas abouti. Écrivez à <a href="mailto:hmreadinessindustry@gmail.com">hmreadinessindustry@gmail.com</a> ou <a href="' +
+              'L\'envoi n\'a pas abouti. Écrivez à <a href="mailto:herve.mengue@readiness-industry.fr">herve.mengue@readiness-industry.fr</a> ou <a href="' +
               mailto +
               '">envoyez un e-mail prérempli</a>.';
             show(err, true);

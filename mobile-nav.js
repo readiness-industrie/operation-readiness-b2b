@@ -53,10 +53,10 @@
     header.dataset.riNavInit = "1";
     var btn =
       header.querySelector(".mobileMenu") ||
-      header.querySelector(".advMobileMenu");
+      header.querySelector(".siteMobileMenu");
     var panel =
       header.querySelector(".mobileLinks") ||
-      header.querySelector(".advMobileLinks");
+      header.querySelector(".siteMobileLinks");
     var nav = bindMenu(btn, panel, header);
     wireBrandToggle(header, nav);
   }
@@ -74,18 +74,16 @@
       '<a class="identity" href="index.html" aria-label="Readiness Industry">' +
       '<span class="identity-mark" aria-hidden="true"><span></span><span></span><span></span></span>' +
       "<span><strong>Readiness Industry</strong><small>Prêt au Jour J</small></span></a>" +
-      '<nav class="advDesktopNav" aria-label="Navigation principale">' +
+      '<nav class="siteDesktopNav" aria-label="Navigation principale">' +
       '<a href="index.html">Accueil</a>' +
       '<a href="pret-au-jour-j.html">Prêt au Jour J</a>' +
-      '<a href="renfort-administratif.html">Renfort ADV</a>' +
       "</nav>" +
-      '<button class="advMobileMenu" type="button" aria-expanded="false" aria-label="Ouvrir le menu">' +
+      '<button class="siteMobileMenu" type="button" aria-expanded="false" aria-label="Ouvrir le menu">' +
       '<span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>' +
       "</button>" +
-      '<div class="advMobileLinks">' +
+      '<div class="siteMobileLinks">' +
       '<a href="index.html">Accueil</a>' +
       '<a href="pret-au-jour-j.html">Prêt au Jour J</a>' +
-      '<a href="renfort-administratif.html">Renfort ADV (commandes, livraisons, factures)</a>' +
       '<a href="mentions-legales.html">Mentions légales</a>' +
       "</div></div>";
 

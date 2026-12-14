@@ -31,7 +31,7 @@
     "@type": "Organization",
     "@id": "https://www.readiness-industry.fr/#organization",
     "name": "Readiness Industry",
-    "email": "hmreadinessindustry@gmail.com",
+    "email": "herve.mengue@readiness-industry.fr",
     "telephone": "+33628717459"
   }
 }
@@ -45,7 +45,7 @@ header{height:var(--header-height);border-bottom:1px solid #182932;background:rg
 .mobileMenu{display:none;flex-shrink:0;background:transparent;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:44px;min-height:44px;cursor:pointer}.menu-bars{display:grid;gap:4px;width:18px}.menu-bars span{display:block;height:2px;background:currentColor;border-radius:2px}
 .mobileLinks{display:none}.mobileLinks a{text-decoration:none}
 main{padding:56px 0 72px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:8px 0 12px}.eyebrow{font-size:.7rem;color:var(--a);font-weight:900;letter-spacing:.15em;text-transform:uppercase;margin:0}.lead{color:var(--mut);margin:0 0 8px}
-.coords{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0 8px}.coords a{color:var(--a);font-weight:800;text-decoration:none}
+.coords{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:18px 0 8px}.coords a{color:var(--a);font-weight:800;text-decoration:none}.coords a.btn{margin-top:0;text-decoration:none;color:#061014}.slotNote{color:var(--mut);font-size:.9rem;margin:0 0 8px}
 .lead-form{margin-top:26px;text-align:left;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--p);position:relative}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .lead-form label{display:grid;gap:6px;font-size:.76rem;font-weight:850;color:var(--mut)}
@@ -64,7 +64,7 @@ main{padding:56px 0 72px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.05;lett
 .formWait{margin:18px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--p);color:var(--mut);font-size:.9rem}
 footer{border-top:1px solid var(--line);padding:25px 0;color:#71848e;font-size:.76rem}footer a{color:#d5e4ea}
 @media(max-width:800px){.mainNav{display:none}.mobileMenu{display:flex;align-items:center;justify-content:center}.mobileLinks.open{display:block;position:fixed;top:calc(var(--header-height) + 6px);right:max(13px,env(safe-area-inset-right,0px));width:min(280px,calc(100vw - 26px));padding:8px;background:rgba(13,25,34,.98);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 50px #0009;z-index:1500}.mobileLinks a{display:block;padding:11px;color:var(--mut);font-weight:800;font-size:.8rem}header.menu-open{z-index:1490}}
-@media(max-width:600px){.form-grid{grid-template-columns:1fr}.lead-form .btn{width:100%;justify-content:center}}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr}.lead-form .btn,.coords .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <script src="/analytics.js" defer></script>
@@ -74,17 +74,18 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:#71848e;font-size:.
 <header><div class="nav">
 <a class="logo" href="/">READINESS <i>INDUSTRY</i></a>
 <nav class="mainNav" aria-label="Navigation principale">
-<a href="/#parcours">En 7 jours</a><a href="/#tarifs">Tarifs</a><a href="/renfort-administratif.html">Renfort ADV</a><a href="/pret-au-jour-j.html">Prêt au Jour J</a><a href="/contact/" aria-current="page">Contact</a>
+<a href="/#parcours">En 7 jours</a><a href="/#tarifs">Tarifs</a><a href="/pret-au-jour-j.html">Prêt au Jour J</a><a href="/contact/" aria-current="page">Contact</a>
 </nav>
 <button class="mobileMenu" type="button" aria-expanded="false" aria-label="Ouvrir le menu"><span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span></button>
-<div class="mobileLinks"><a href="/">Accueil</a><a href="/#tarifs">Tarifs</a><a href="/renfort-administratif.html">Renfort ADV</a><a href="/pret-au-jour-j.html">Prêt au Jour J</a><a href="/contact/">Contact</a></div>
+<div class="mobileLinks"><a href="/">Accueil</a><a href="/#tarifs">Tarifs</a><a href="/pret-au-jour-j.html">Prêt au Jour J</a><a href="/contact/">Contact</a></div>
 </div></header>
 <main>
 <div class="wrap">
 <p class="eyebrow">Readiness Industry</p>
 <h1>Contact</h1>
 <p class="lead">Hervé MENGUE, à Beauvais. Décrivez le jalon, les points encore ouverts et les interlocuteurs. Un court échange de 15 minutes, si vous le souhaitez.</p>
-<p class="coords"><a href="mailto:hmreadinessindustry@gmail.com">hmreadinessindustry@gmail.com</a><a href="tel:+33628717459">+33 6 28 71 74 59</a></p>
+<p class="coords"><a class="btn btn-slot" href="/choisir-un-creneau.html" target="_blank" rel="noopener noreferrer">Choisir un créneau</a><a href="mailto:herve.mengue@readiness-industry.fr">herve.mengue@readiness-industry.fr</a><a href="tel:+33628717459">+33 6 28 71 74 59</a></p>
+<p class="slotNote">Premier échange de 15 minutes, en visio ou dans vos locaux, si vous préférez.</p>
 <form class="lead-form" id="contact-page" data-ri-contact data-form-name="contact_page" data-lead-method="contact_page" action="#" method="post" novalidate>
 <div class="hp" aria-hidden="true"><label>Ne pas remplir<input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
 <div class="form-grid">
@@ -102,7 +103,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:#71848e;font-size:.
 </form>
 </div>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Readiness Industry · Hervé MENGUE, EI · Beauvais · SIRET 104&nbsp;588&nbsp;215&nbsp;00012 · <a href="tel:+33628717459">+33 6 28 71 74 59</a> · <a href="mailto:hmreadinessindustry@gmail.com">hmreadinessindustry@gmail.com</a><br><a href="/">Accueil</a> · <a href="/pret-au-jour-j.html">Prêt au Jour J</a> · <a href="/renfort-administratif.html">Renfort ADV</a> · <a href="/confidentialite.html">Confidentialité</a> · <a href="/mentions-legales.html">Mentions légales et confidentialité</a> · <a href="/conditions.html">Conditions de vente</a></div></footer>
+<footer><div class="wrap">© <span id="year"></span> Readiness Industry · Hervé MENGUE, EI · Beauvais · SIRET 104&nbsp;588&nbsp;215&nbsp;00012 · <a href="tel:+33628717459">+33 6 28 71 74 59</a> · <a href="mailto:herve.mengue@readiness-industry.fr">herve.mengue@readiness-industry.fr</a><br><a href="/">Accueil</a> · <a href="/pret-au-jour-j.html">Prêt au Jour J</a> · <a href="/confidentialite.html">Confidentialité</a> · <a href="/mentions-legales.html">Mentions légales et confidentialité</a> · <a href="/conditions.html">Conditions de vente</a></div></footer>
 <script>
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>

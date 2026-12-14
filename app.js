@@ -9,7 +9,7 @@
     maximumFractionDigits: 0
   });
 
-  const CONTACT_EMAIL = "hmreadinessindustry@gmail.com";
+  const CONTACT_EMAIL = "herve.mengue@readiness-industry.fr";
   const ANALYTICS_MEASUREMENT_ID = "G-CXBR9QTFXS";
   const ANALYTICS_CONSENT_KEY = "readiness_analytics_consent_v1";
 

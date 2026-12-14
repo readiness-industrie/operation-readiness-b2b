@@ -5,7 +5,6 @@ const BASE =
   "https://readiness-industrie.github.io/operation-readiness-b2b";
 const PAGES = [
   "/",
-  "/renfort-administratif.html",
   "/premier-echange.html",
   "/mentions-legales.html",
   "/prerequis-mise-en-service-industrielle.html",
@@ -126,18 +125,6 @@ async function testFormsNoSubmit(page) {
     if (await page.locator("#form-success").isHidden()) add("form", "/", "Soumission contact simulée: pas de succès affiché");
   }
 
-  await page.goto(BASE + "/renfort-administratif.html#contact-adv", { waitUntil: "networkidle" });
-  const af = page.locator("#adv-form");
-  if (!(await af.count())) add("form", "/renfort-administratif.html", "Formulaire ADV absent");
-  else {
-    await af.locator('[name="nom"]').fill("Test");
-    await af.locator('[name="entreprise"]').fill("Test SA");
-    await af.locator('[name="email"]').fill("test@example.com");
-    await af.locator('[name="contexte"]').fill("Test");
-    await af.locator('button[type="submit"]').click();
-    await page.waitForTimeout(500);
-  }
-
   await page.goto(BASE + "/premier-echange.html", { waitUntil: "networkidle" });
   await page.locator("#name").fill("Test");
   await page.locator("#company").fill("Test SA");
@@ -150,21 +137,6 @@ async function testFormsNoSubmit(page) {
 async function testAnchorHeaderOverlap(page) {
   const iphone = devices["iPhone 13"];
   await page.setViewportSize(iphone.viewport);
-  await page.goto(BASE + "/renfort-administratif.html", { waitUntil: "networkidle" });
-  await page.locator(".advMobileMenu").click();
-  await page.locator('.advMobileLinks a[href="#tarifs"]').click();
-  await page.waitForTimeout(600);
-  const overlap = await page.evaluate(() => {
-    const hdr = document.querySelector(".site-header");
-    const h2 = document.querySelector("#tarifs h2");
-    if (!hdr || !h2) return true;
-    const hb = hdr.getBoundingClientRect().bottom;
-    const t = h2.getBoundingClientRect().top;
-    return t < hb + 4;
-  });
-  if (overlap) {
-    add("layout", "/renfort-administratif.html#tarifs", "Titre Tarifs masqué sous l'en-tête fixe (ancre mobile)");
-  }
   await page.goto(BASE + "/#tarifs", { waitUntil: "networkidle" });
   await page.waitForTimeout(400);
   const homeOverlap = await page.evaluate(() => {
@@ -185,7 +157,7 @@ async function dismissCookieBanner(page) {
 }
 
 async function tapMenuButton(page, pagePath, label) {
-  const btn = page.locator(".mobileMenu, .advMobileMenu").first();
+  const btn = page.locator(".mobileMenu, .siteMobileMenu").first();
   if (!(await btn.isVisible().catch(() => false))) {
     add("menu", pagePath, `${label}: bouton menu absent en mobile`);
     return;
@@ -195,7 +167,7 @@ async function tapMenuButton(page, pagePath, label) {
     add("menu", pagePath, `${label}: zone tactile menu < 44px`);
   }
   const hit = await page.evaluate(() => {
-    const btn = document.querySelector(".mobileMenu, .advMobileMenu");
+    const btn = document.querySelector(".mobileMenu, .siteMobileMenu");
     if (!btn) return { ok: false };
     const r = btn.getBoundingClientRect();
     const el = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
@@ -205,11 +177,11 @@ async function tapMenuButton(page, pagePath, label) {
   await btn.tap({ force: true });
   await page.waitForTimeout(350);
   const open =
-    (await page.locator(".mobileLinks.open, .advMobileLinks.open").count()) > 0;
+    (await page.locator(".mobileLinks.open, .siteMobileLinks.open").count()) > 0;
   if (!open) add("menu", pagePath, `${label}: panneau menu non ouvert après tap`);
   else {
     const visible = await page.evaluate(() => {
-      const panel = document.querySelector(".mobileLinks.open, .advMobileLinks.open");
+      const panel = document.querySelector(".mobileLinks.open, .siteMobileLinks.open");
       if (!panel) return { ok: false, why: "no panel" };
       const r = panel.getBoundingClientRect();
       const cx = r.left + r.width / 2;
@@ -252,20 +224,20 @@ async function testMobileMenuOnDevice(browser, device, deviceLabel) {
     await page.goto(BASE + (p === "/" ? "/" : p), { waitUntil: "networkidle" });
     await dismissCookieBanner(page);
     const hasBtn = await page
-      .locator(".mobileMenu, .advMobileMenu")
+      .locator(".mobileMenu, .siteMobileMenu")
       .first()
       .isVisible()
       .catch(() => false);
     if (!hasBtn) continue;
     await tapMenuButton(page, p, `${deviceLabel}`);
   }
-  await page.goto(BASE + "/renfort-administratif.html", { waitUntil: "networkidle" });
+  await page.goto(BASE + "/prerequis-mise-en-service-industrielle.html", { waitUntil: "networkidle" });
   await dismissCookieBanner(page);
-  await page.locator(".advMobileLinks").evaluate((el) => el.classList.remove("open"));
+  await page.locator(".siteMobileLinks").evaluate((el) => el.classList.remove("open"));
   await page.locator(".site-header .identity").first().tap();
   await page.waitForTimeout(350);
-  if (!(await page.locator(".advMobileLinks.open").count())) {
-    add("menu", "/renfort-administratif.html", `${deviceLabel}: tap marque gauche n'ouvre pas le menu`);
+  if (!(await page.locator(".siteMobileLinks.open").count())) {
+    add("menu", "/prerequis-mise-en-service-industrielle.html", `${deviceLabel}: tap marque gauche n'ouvre pas le menu`);
   }
   await testMenuWhileScrolled(page, deviceLabel);
   await context.close();
@@ -290,7 +262,7 @@ async function main() {
 
   const mobileCtx = await browser.newContext({ ...devices["iPhone 13"] });
   const mp = await mobileCtx.newPage();
-  for (const p of ["/", "/renfort-administratif.html", "/premier-echange.html"]) {
+  for (const p of ["/", "/premier-echange.html", "/pret-au-jour-j.html"]) {
     await auditPage(mp, p, "mobile");
   }
 

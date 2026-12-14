@@ -8,7 +8,6 @@ const BASE =
 const OUT = process.env.OUT_DIR || "/opt/cursor/artifacts/mobile-audit";
 const PAGES = [
   "/",
-  "/renfort-administratif.html",
   "/premier-echange.html",
   "/mentions-legales.html",
   "/prerequis-mise-en-service-industrielle.html",
@@ -112,7 +111,7 @@ async function auditPage(page, pagePath, phase) {
   });
 
   const menuBtn = page
-    .locator(".mobileMenu, .advMobileMenu, .nav-toggle")
+    .locator(".mobileMenu, .siteMobileMenu, .nav-toggle")
     .first();
   if (await menuBtn.isVisible().catch(() => false)) {
     const box = await menuBtn.boundingBox();
@@ -122,7 +121,7 @@ async function auditPage(page, pagePath, phase) {
       const hit = await page.evaluate(
         ({ x, y }) => {
           const btn = document.querySelector(
-            ".mobileMenu, .advMobileMenu, .nav-toggle"
+            ".mobileMenu, .siteMobileMenu, .nav-toggle"
           );
           const el = document.elementFromPoint(x, y);
           if (!btn || !el) return { ok: false, top: null };
@@ -147,7 +146,7 @@ async function auditPage(page, pagePath, phase) {
     await page.waitForTimeout(350);
 
     const open =
-      (await page.locator(".mobileLinks.open, .advMobileLinks.open").count()) > 0 ||
+      (await page.locator(".mobileLinks.open, .siteMobileLinks.open").count()) > 0 ||
       (await page.locator(".site-header.menu-open .main-nav").count()) > 0;
 
     if (!open) {
@@ -157,7 +156,7 @@ async function auditPage(page, pagePath, phase) {
         path: path.join(OUT, `${phase}-${name}-menu-open.png`),
       });
       const firstLink = page
-        .locator(".mobileLinks.open a, .advMobileLinks.open a, .site-header.menu-open .main-nav a")
+        .locator(".mobileLinks.open a, .siteMobileLinks.open a, .site-header.menu-open .main-nav a")
         .first();
       if (await firstLink.count()) {
         const href = await firstLink.getAttribute("href");
